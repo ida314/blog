@@ -24,10 +24,11 @@ In my free time you will often find me practicing Jiu-Jitsu, reading, or learnin
 ### Honors
 | | |
 |:--|:--|
-| 2024 | **Dean's Circle Honors Seminar** — NYU Liberal Studies |
-| 2024 | **Dean's List** — NYU Liberal Studies |
+| Jan.–May 2026 | **Creativity & Innovation Fellowship** — NYU Shanghai. Studied creativity and innovation in modern China. Personal project on Buddhism; built Monk in Your Pocket. |
+| Sep. 2024 – May 2025 | **Dean's Circle Honors Seminar** — NYU Liberal Studies. Year-long seminar on borders, including a trip to Abu Dhabi. Paper: "AI Bifurcation and U.S.-China Technological Fragmentation" |
+| 2023–2024 | **Dean's List** — NYU Liberal Studies |
 
-: {tbl-colwidths="[12,88]" .borderless .honors-table}
+: {tbl-colwidths="[14,86]" .borderless .honors-table .honors-wide}
 
 ### Open Source
 
@@ -38,15 +39,21 @@ In my free time you will often find me practicing Jiu-Jitsu, reading, or learnin
 
 ### Projects
 
+- [Monk in Your Pocket](https://github.com/ida314/miyp): A chatbot that answers personal struggles with guidance from early Buddhist scriptures, citing each passage
+- [p80](https://github.com/ida314/p80): Turns videos a learner already watches into offline vocabulary and grammar drills
 - [job-tracker](https://github.com/ida314/job-tracker): A deterministic pipeline that checks ~89 company job boards every night
 - [stupid-inference-router](https://github.com/ida314/stupid-inference-router): A model-aware scheduler that shares one GPU between several LLMs
 - [mark](https://github.com/ida314/mark): A persistent personal agent with a crash-safe journal, running on local hardware
 - [p99](https://github.com/ida314/p99): A local-first TUI that turns interview prep into timed, scored runs with spaced repetition
 - [uselimit](https://github.com/ida314/uselimit): A zero-dependency TypeScript library for usage quotas in AI/API products
 
-### Competitions
+### Spoken languages
+| | |
+|:--|:--|
+| English | Native |
+| Japanese | Native, spoken at home |
+| Mandarin | Intermediate |
+| Portuguese | Basic |
+| Russian | Basic |
 
-#### Codeforces
-
-<div id="cf-graph" class="cf-graph" data-handle="ida8"><a class="cf-fallback" href="https://codeforces.com/profile/ida8" target="_blank" rel="noopener">Codeforces profile</a></div>
-<script src="cf-graph.js"></script>
+: {tbl-colwidths="[24,76]" .borderless .honors-table}

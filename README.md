@@ -8,6 +8,7 @@ Source for my personal site and posts at [dylanyuma.com](https://dylanyuma.com),
 |---|---|
 | `index.md` | Home page and bio |
 | `posts.md` | Posts listing |
+| `other.md` | Other page: the Codeforces rating graph |
 | `posts/<slug>/index.md` | One folder per published post, with its images alongside |
 | `_drafts/` | Unpublished posts. Gitignored, so it stays on this machine, and Quarto skips `_` folders so it never renders |
 | `_headers`, `.assetsignore` | Response headers and files excluded from the Cloudflare Worker's assets |

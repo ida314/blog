@@ -17,6 +17,7 @@ website:
       - href: index.md
         text: Home
       - posts.md
+      - other.md
 
 
 format:
