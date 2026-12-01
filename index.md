@@ -30,13 +30,6 @@ In my free time you will often find me practicing Jiu-Jitsu, reading, or learnin
 
 : {tbl-colwidths="[14,86]" .borderless .honors-table .honors-wide}
 
-### Open Source
-
-  - [OpenTelemetry Collector 
-  #15371](https://github.com/open-telemetry/opentelemetry-collector/pull/15371)
-  (merged): Added stability levels for resource attributes to `mdatagen`, the
-  Collector's code generator, including schema, validation and generated docs
-
 ### Projects
 
 - [Monk in Your Pocket](https://github.com/ida314/miyp): A chatbot that answers personal struggles with guidance from early Buddhist scriptures, citing each passage
@@ -46,6 +39,13 @@ In my free time you will often find me practicing Jiu-Jitsu, reading, or learnin
 - [mark](https://github.com/ida314/mark): A persistent personal agent with a crash-safe journal, running on local hardware
 - [p99](https://github.com/ida314/p99): A local-first TUI that turns interview prep into timed, scored runs with spaced repetition
 - [uselimit](https://github.com/ida314/uselimit): A zero-dependency TypeScript library for usage quotas in AI/API products
+
+### Open Source
+
+  - [OpenTelemetry Collector 
+  #15371](https://github.com/open-telemetry/opentelemetry-collector/pull/15371)
+  (merged): Added stability levels for resource attributes to `mdatagen`, the
+  Collector's code generator, including schema, validation and generated docs
 
 ### Spoken languages
 | | |
