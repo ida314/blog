@@ -9,6 +9,11 @@
   padding: 0.2rem 0.5rem 0.2rem 0;
 }
 
+/* Honors: let each entry run the full width so it fits on one line */
+.honors-table.honors-wide {
+  max-width: none;
+}
+
 /* Pin content to the left, in line with the navbar links, and let it fill the window: Quarto centres a capped column between 5fr gutters */
 @media (min-width: 992px) {
   body .page-columns {

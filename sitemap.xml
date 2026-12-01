@@ -2,22 +2,26 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://dylanyuma.com/index.html</loc>
-    <lastmod>2026-11-24T21:18:35.749Z</lastmod>
+    <lastmod>2026-12-01T16:45:15.966Z</lastmod>
   </url>
   <url>
     <loc>https://dylanyuma.com/posts.html</loc>
-    <lastmod>2026-11-24T21:18:35.749Z</lastmod>
-  </url>
-  <url>
-    <loc>https://dylanyuma.com/posts/vacuous-buddhism/index.html</loc>
-    <lastmod>2026-11-24T21:18:35.752Z</lastmod>
+    <lastmod>2026-12-01T16:45:15.966Z</lastmod>
   </url>
   <url>
     <loc>https://dylanyuma.com/posts/stupid-inference-router/index.html</loc>
-    <lastmod>2026-11-24T21:18:35.751Z</lastmod>
+    <lastmod>2026-12-01T16:45:15.969Z</lastmod>
+  </url>
+  <url>
+    <loc>https://dylanyuma.com/posts/vacuous-buddhism/index.html</loc>
+    <lastmod>2026-12-01T16:45:15.969Z</lastmod>
+  </url>
+  <url>
+    <loc>https://dylanyuma.com/other.html</loc>
+    <lastmod>2026-12-01T16:45:15.966Z</lastmod>
   </url>
   <url>
     <loc>https://dylanyuma.com/LICENSE.html</loc>
-    <lastmod>2026-11-24T21:18:35.749Z</lastmod>
+    <lastmod>2026-12-01T16:45:15.966Z</lastmod>
   </url>
 </urlset>
