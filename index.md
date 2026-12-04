@@ -9,7 +9,7 @@ toc: false
 
 ## Contact
 
-| NYC
+| NYC, Hong Kong
 | Email: dylan[at]dodds[dot]org
 | [GitHub](https://github.com/ida314)
 | [LinkedIn](https://linkedin.com/in/dylandodds)
@@ -17,9 +17,13 @@ toc: false
 
 ## About
 
-I'm a senior studying CS at NYU, graduating in May 2027. Most of my engineering work has been backend for ML systems, and right now I'm most interested in inference infrastructure and observability for production systems.
+I'm a senior studying CS at NYU, graduating in May 2027. Most of my engineering work has been backend for AI/ML systems, and right now I'm most interested in agents, inference infrastructure and observability for AI native systems.
 
 In my free time you will often find me practicing Jiu-Jitsu, reading, or learning a new language.
+
+English (native), Japanese (native), Chinese (intermediate), Portuguese (basic)
+
+---
 
 ### Honors
 | | |
@@ -32,12 +36,12 @@ In my free time you will often find me practicing Jiu-Jitsu, reading, or learnin
 
 ### Projects
 
-- [Monk in Your Pocket](https://github.com/ida314/miyp): A chatbot that answers personal struggles with guidance from early Buddhist scriptures, citing each passage
-- [p80](https://github.com/ida314/p80): Turns videos a learner already watches into offline vocabulary and grammar drills
-- [job-tracker](https://github.com/ida314/job-tracker): A deterministic pipeline that checks ~89 company job boards every night
-- [stupid-inference-router](https://github.com/ida314/stupid-inference-router): A model-aware scheduler that shares one GPU between several LLMs
 - [mark](https://github.com/ida314/mark): A persistent personal agent with a crash-safe journal, running on local hardware
-- [p99](https://github.com/ida314/p99): A local-first TUI that turns interview prep into timed, scored runs with spaced repetition
+- [stupid-inference-router](https://github.com/ida314/stupid-inference-router): A model-aware scheduler that shares one GPU between several LLMs
+- [job-tracker](https://github.com/ida314/job-tracker): A deterministic pipeline that checks ~89 company job boards every night
+- [Monk in Your Pocket](https://github.com/ida314/miyp): A chatbot that answers personal struggles with guidance from early Buddhist scriptures, citing each passage
+- [p80 (Language Learning)](https://github.com/ida314/p80): Turns videos a learner already watches into offline vocabulary and grammar drills
+- [p99 (DSA Study Tool)](https://github.com/ida314/p99): A local-first TUI that turns interview prep into timed, scored runs with spaced repetition
 - [uselimit](https://github.com/ida314/uselimit): A zero-dependency TypeScript library for usage quotas in AI/API products
 
 ### Open Source
@@ -46,14 +50,3 @@ In my free time you will often find me practicing Jiu-Jitsu, reading, or learnin
   #15371](https://github.com/open-telemetry/opentelemetry-collector/pull/15371)
   (merged): Added stability levels for resource attributes to `mdatagen`, the
   Collector's code generator, including schema, validation and generated docs
-
-### Spoken languages
-| | |
-|:--|:--|
-| English | Native |
-| Japanese | Native, spoken at home |
-| Mandarin | Intermediate |
-| Portuguese | Basic |
-| Russian | Basic |
-
-: {tbl-colwidths="[24,76]" .borderless .honors-table}

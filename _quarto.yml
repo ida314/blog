@@ -26,7 +26,8 @@ format:
       light: [cosmo, theme.scss]
       dark: [darkly, theme.scss]
     css: styles.css
-    include-after-body: _subscribe.html # Buttondown signup dropdown in the navbar
+    # Subscribe dropdown hidden for now; uncomment to bring it back
+    # include-after-body: _subscribe.html # Buttondown signup dropdown in the navbar
     include-in-header:
       # Quarto only adds the feed link to posts.html; this lets readers find it from any page
       text: <link rel="alternate" type="application/rss+xml" title="Dylan Dodds" href="/posts.xml">
