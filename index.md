@@ -17,9 +17,11 @@ toc: false
 
 ## About
 
-I'm a senior studying CS at NYU, graduating in May 2027. Most of my engineering work has been backend for AI/ML systems, and right now I'm most interested in agents, inference infrastructure and observability for AI native systems.
+I'm a senior studying CS at NYU, graduating in May 2027. My past engineering work has been backend for AI/ML systems and full-stack applications for manufacturing, and right now I'm most interested in agents, LLM evals and observability, and inference infrastructure.
 
-In my free time you will often find me practicing Jiu-Jitsu, reading, or learning a new language.
+I grew up in Hong Kong speaking English and Japanese at home, and I've recently spent much of my time in China, with a semester at NYU Shanghai and an internship in Shenzhen. I'm drawn to work that connects the U.S. and Asia, whether through technology, research or people.
+
+In my free time you will often find me doing Jiu-Jitsu, cooking, reading a book, or learning a new language.
 
 English (native), Japanese (native), Chinese (intermediate), Portuguese (basic)
 
