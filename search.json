@@ -1,24 +1,31 @@
 [
   {
-    "objectID": "index.html#contact",
-    "href": "index.html#contact",
-    "title": "Dylan Dodds",
-    "section": "Contact",
-    "text": "Contact\nNYC, Hong Kong\nEmail: dylan[at]dodds[dot]org\nGitHub\nLinkedIn\nX"
-  },
-  {
-    "objectID": "index.html#about",
-    "href": "index.html#about",
-    "title": "Dylan Dodds",
-    "section": "About",
-    "text": "About\nI’m a senior studying CS at NYU, graduating in May 2027. My past engineering work has been backend for AI/ML systems and full-stack applications for manufacturing, and right now I’m most interested in agents, LLM evals and observability, and inference infrastructure.\nI grew up in Hong Kong speaking English and Japanese at home, and I’ve recently spent much of my time in China, with a semester at NYU Shanghai and an internship in Shenzhen. I’m drawn to work that connects the U.S. and Asia, whether through technology, research or people.\nIn my free time you will often find me doing Jiu-Jitsu, cooking, reading a book, or learning a new language.\nEnglish (native), Japanese (native), Chinese (intermediate), Portuguese (basic)\n\n\nHonors\n\n\n\n\n\n\n\nJan.–May 2026\nCreativity & Innovation Fellowship — NYU Shanghai. Studied creativity and innovation in modern China. Personal project on Buddhism; built Monk in Your Pocket.\n\n\nSep. 2024 – May 2025\nDean’s Circle Honors Seminar — NYU Liberal Studies. Year-long seminar on borders. Paper: “US–China AI Race: Navigating the Bifurcation of Global Technology Ecosystems”\n\n\n2023–2024\nDean’s List — NYU Liberal Studies\n\n\n\n\n\nProjects\n\nmark: A persistent personal agent with a crash-safe journal, running on local hardware\nstupid-inference-router: A model-aware scheduler that shares one GPU between several LLMs\njob-tracker: A deterministic pipeline that checks ~89 company job boards every night\nMonk in Your Pocket: A chatbot that answers personal struggles with guidance from early Buddhist scriptures, citing each passage\np80 (Language Learning): Turns videos a learner already watches into offline vocabulary and grammar drills\np99 (DSA Study Tool): A local-first TUI that turns interview prep into timed, scored runs with spaced repetition\nuselimit: A zero-dependency TypeScript library for usage quotas in AI/API products\n\n\n\nOpen Source\n\nOpenTelemetry Collector #15371 (merged): Added stability levels for resource attributes to mdatagen, the Collector’s code generator, including schema, validation and generated docs"
-  },
-  {
-    "objectID": "posts.html",
-    "href": "posts.html",
-    "title": "Posts",
+    "objectID": "posts/vacuous-buddhism/index.html",
+    "href": "posts/vacuous-buddhism/index.html",
+    "title": "Vacuous Truth and Buddhism",
     "section": "",
-    "text": "RSS\n\n\n\n\n\n\n\nAug 2026  How I tried to trick my homelab services: How I built a model-aware LLM scheduler so one GPU can serve every service in my homelab.\n\n\nOct 2026 Vacuous Truth and Buddhism: How we can use vacuous truth to examine hard Buddhist concepts.\n\n\nMay 2025 US–China AI Race: Navigating the Bifurcation of Global Technology Ecosystems: How techno-nationalism and weaponized interdependence are splitting AI into two partially separate technology ecosystems, and what that means for everyone else.\n\n\nNo matching items"
+    "text": "Euler diagram of a vacuously true implication. Image: The Proofs Project, Department of Mathematics, Virginia Tech (source)."
+  },
+  {
+    "objectID": "posts/vacuous-buddhism/index.html#vacuous-truth-in-computer-science",
+    "href": "posts/vacuous-buddhism/index.html#vacuous-truth-in-computer-science",
+    "title": "Vacuous Truth and Buddhism",
+    "section": "Vacuous Truth in Computer Science",
+    "text": "Vacuous Truth in Computer Science\nIn discrete mathematics, a universally quantified statement has the form:\n\\[\n\\forall x \\in S,\\ P(x)\n\\]\nThis means that for every element in set \\(S\\), some property \\(P\\) holds.\nBut what happens if \\(S\\) is empty?\nThe statement is still true! Since there are no elements in \\(S\\), there can’t be any counterexamples. This is called vacuous truth.\nFor example, “Every unicorn in my apartment is blue” is technically true if there are no unicorns in my apartment.\nThis idea appears in programming, too:\nall([])  # True\nPython’s all() returns True for an empty iterable because no element violates the condition.\nWhat’s interesting is that the truth comes entirely from the absence of objects that we are making claims about."
+  },
+  {
+    "objectID": "posts/vacuous-buddhism/index.html#buddhism-through-vacuous-truth",
+    "href": "posts/vacuous-buddhism/index.html#buddhism-through-vacuous-truth",
+    "title": "Vacuous Truth and Buddhism",
+    "section": "Buddhism Through Vacuous Truth",
+    "text": "Buddhism Through Vacuous Truth\n\n1. Non-Self (Anattā)\nSuppose you ask yourself, “What defines my worth? Is it my career, intelligence, or achievements?” Buddhism challenges the assumption underlying this question: that there is a permanent, independent self whose worth needs to be defined. The Buddhist concept of anattā, or non-self, teaches that what we call the self is not a fixed, unchanging entity.\nNow imagine a set \\(S\\) containing all permanent, independent selves. Under this Buddhist view, \\(S\\) is empty. Statements like “Every permanent self derives its worth from career success” become vacuously true.\nThe important takeaway isn’t that career success defines our worth. Just like the unicorns in my apartment, the statement is only true because \\(S\\) is empty, so it doesn’t actually tell us anything about career success.\n\n\n2. Impermanence (Anicca)\nAnother central Buddhist teaching is anicca, or impermanence: conditioned things are subject to change. Consider the statement, “Every achievement that guarantees permanent happiness is worth pursuing.” If no achievement can guarantee permanent happiness, the set of such achievements is empty, making the statement vacuously true.\nAgain, this doesn’t mean those achievements are worth pursuing. The opposite statement, “No achievement that guarantees permanent happiness is worth pursuing,” is vacuously true as well. When a statement and its opposite are both true, it’s a sign that the set we’re reasoning about is empty, not that we’ve learned something about what’s in it."
+  },
+  {
+    "objectID": "posts/vacuous-buddhism/index.html#conclusion",
+    "href": "posts/vacuous-buddhism/index.html#conclusion",
+    "title": "Vacuous Truth and Buddhism",
+    "section": "Conclusion",
+    "text": "Conclusion\nOf course, vacuous truth is a logical property, not a proof of Buddhist philosophy. But I find this analogy particularly useful as it frames challenging Buddhist concepts using vacuous truth, a concept that I am already familiar with."
   },
   {
     "objectID": "posts/stupid-inference-router/index.html",
@@ -75,6 +82,62 @@
     "title": "How I tried to trick my homelab services",
     "section": "Next steps",
     "text": "Next steps\nI proved everything above against a mock backend and one real vLLM. What is still unproven in this design is that the deployment currently only runs a single model, and a single model never swaps. So my scheduling algorithm hasn’t actually made a decision under load yet. However, SIR is designed for it now, and all my services already talk to the SIR client package, so adding a second model requires no code change in any of them. The case where I would use smaller LLMs is my p80 language learning tool, and per-language models there are still a TODO.\nSome further steps could be adding something like a simple prediction algorithm, which could use historical data (which models were requested, and when) and SIR could preemptively load and unload models based on the probability of needing them at that time."
+  },
+  {
+    "objectID": "other.html",
+    "href": "other.html",
+    "title": "Other",
+    "section": "",
+    "text": "Codeforces profile"
+  },
+  {
+    "objectID": "other.html#competitions",
+    "href": "other.html#competitions",
+    "title": "Other",
+    "section": "",
+    "text": "Codeforces profile"
+  },
+  {
+    "objectID": "LICENSE.html",
+    "href": "LICENSE.html",
+    "title": "License",
+    "section": "",
+    "text": "Copyright © 2026 Dylan Dodds"
+  },
+  {
+    "objectID": "LICENSE.html#writing-and-images",
+    "href": "LICENSE.html#writing-and-images",
+    "title": "License",
+    "section": "Writing and images",
+    "text": "Writing and images\nThe posts, pages and images on this site are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). You may share and adapt them for any purpose, as long as you give appropriate credit, link to the license, and indicate if changes were made."
+  },
+  {
+    "objectID": "LICENSE.html#code",
+    "href": "LICENSE.html#code",
+    "title": "License",
+    "section": "Code",
+    "text": "Code\nThe site’s source code, and code snippets in posts, are licensed under the MIT License:\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\nTHE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE."
+  },
+  {
+    "objectID": "posts.html",
+    "href": "posts.html",
+    "title": "Posts",
+    "section": "",
+    "text": "RSS\n\n\n\n\n\n\n\nAug 2026  How I tried to trick my homelab services: How I built a model-aware LLM scheduler so one GPU can serve every service in my homelab.\n\n\nOct 2026 Vacuous Truth and Buddhism: How we can use vacuous truth to examine hard Buddhist concepts.\n\n\nMay 2025 US–China AI Race: Navigating the Bifurcation of Global Technology Ecosystems: How techno-nationalism and weaponized interdependence are splitting AI into two partially separate technology ecosystems, and what that means for everyone else.\n\n\nNo matching items"
+  },
+  {
+    "objectID": "index.html#contact",
+    "href": "index.html#contact",
+    "title": "Dylan Dodds",
+    "section": "Contact",
+    "text": "Contact\nNYC, Hong Kong\nEmail: dylan[at]dodds[dot]org\nGitHub\nLinkedIn\nX"
+  },
+  {
+    "objectID": "index.html#about",
+    "href": "index.html#about",
+    "title": "Dylan Dodds",
+    "section": "About",
+    "text": "About\nI’m a senior studying CS at NYU, graduating in May 2027. My past engineering work has been backend for AI/ML systems and full-stack applications for manufacturing, and right now I’m most interested in agents, LLM evals and observability, and inference infrastructure.\nI grew up in Hong Kong speaking English and Japanese at home, and I’ve recently spent much of my time in China, with a semester at NYU Shanghai and an internship in Shenzhen. I’m drawn to work that connects the U.S. and Asia, whether through technology, research or people.\nIn my free time you will often find me doing Jiu-Jitsu, cooking, reading a book, or learning a new language.\nEnglish (native), Japanese (native), Chinese (intermediate), Portuguese (basic)\n\n\nHonors\n\n\n\n\n\n\n\nJan.–May 2026\nCreativity & Innovation Fellowship — NYU Shanghai. Studied creativity and innovation in modern China. Personal project on Buddhism; built Monk in Your Pocket.\n\n\nSep. 2024 – May 2025\nDean’s Circle Honors Seminar — NYU Liberal Studies. Year-long seminar on borders, including a trip to Abu Dhabi. Paper: “US–China AI Race: Navigating the Bifurcation of Global Technology Ecosystems”\n\n\n2023–2024\nDean’s List — NYU Liberal Studies\n\n\n\n\n\nProjects\n\nmark: A persistent personal agent with a crash-safe journal, running on local hardware\nstupid-inference-router: A model-aware scheduler that shares one GPU between several LLMs\njob-tracker: A deterministic pipeline that checks ~89 company job boards every night\nMonk in Your Pocket: A chatbot that answers personal struggles with guidance from early Buddhist scriptures, citing each passage\np80 (Language Learning): Turns videos a learner already watches into offline vocabulary and grammar drills\np99 (DSA Study Tool): A local-first TUI that turns interview prep into timed, scored runs with spaced repetition\nuselimit: A zero-dependency TypeScript library for usage quotas in AI/API products\n\n\n\nOpen Source\n\nOpenTelemetry Collector #15371 (merged): Added stability levels for resource attributes to mdatagen, the Collector’s code generator, including schema, validation and generated docs"
   },
   {
     "objectID": "posts/us-china-ai-bifurcation/index.html",
@@ -159,68 +222,5 @@
     "title": "US–China AI Race: Navigating the Bifurcation of Global Technology Ecosystems",
     "section": "Works Cited:",
     "text": "Works Cited:\nAl Jazeera Media Network. “US Sanction Forces China’s AI Firm SenseTime to Delay IPO.” Al Jazeera, 13 Dec. 2021. https://www.aljazeera.com/economy/2021/12/13/us-sanction-forces-chinas-ai-firm-sensetime-to-delay-ipo.\nBerman, Noah, Lindsay Maizland, and Andrew Chatzky. “Is China’s Huawei a Threat to U.S. National Security?” Council on Foreign Relations, 8 Feb. 2023. https://www.cfr.org/backgrounder/chinas-huawei-threat-us-national-security.\nBonaglia, Davide, Lorena Rivera León, and Sacha Wunsch-Vincent. “End of Year Edition — Against All Odds, Global R&D Has Grown Close to USD 3 Trillion in 2023.” WIPO Global Innovation Index Blog, 18 Dec. 2024. https://www.wipo.int/web/global-innovation-index/w/blogs/2024/end-of-year-edition.\nBrandt, Jessica, Sarah Kreps, Chris Meserole, Pavneet Singh, and Melanie W. Sisson. “Succeeding in the AI Competition with China: A Strategy for Action.” Brookings Institution, Sept. 2022. https://www.brookings.edu/articles/succeeding-in-the-ai-competition-with-china-a-strategy-for-action/.\nCapri, Alex. “Techno-nationalism Is Driving US–China Decoupling in Innovation.” Hinrich Foundation, 10 Sept. 2020. https://www.hinrichfoundation.com/research/article/tech/us-china-decoupling-innovation/.\nCouncil of Economic Advisers (CEA). AI Talent Report. The White House, 14 Jan. 2025. https://bidenwhitehouse.archives.gov/cea/written-materials/2025/01/14/ai-talent-report/.\nEvans, Paul. “Techno-nationalism in China–US Relations: Implications for Universities.” East Asian Policy, vol. 12, no. 2, June 2020, pp. 80-93. https://sppga.cms.arts.ubc.ca/wp-content/uploads/sites/5/2020/08/eap.tech-univ.june20.pdf.\nFarrell, Henry, and Abraham L. Newman. “Weaponized Interdependence: How Global Economic Networks Shape State Coercion.” International Security, vol. 44, no. 1, Summer 2019, pp. 42-79. https://www.belfercenter.org/publication/weaponized-interdependence-how-global-economic-networks-shape-state-coercion.\nGarcía-Herrero, Alicia. “China and the US Might Not Be Decoupling but Their Technologies Are Bifurcating.” Bruegel, 16 May 2023. https://www.bruegel.org/newsletter/china-and-us-might-not-be-decoupling-their-technologies-are-bifurcating.\nIrwin-Hunt, Alex. “AI Dominates Venture Capital Funding in 2024.” fDi Intelligence, 8 Jan. 2025. https://www.fdiintelligence.com/content/41641e67-f00f-53c0-97cb-464b3a883062.\nKitajima, Kensei, and Keisuke Okamura. “The Altering Landscape of US–China Science Collaboration: From Convergence to Divergence.” Humanities and Social Sciences Communications, vol. 12, article 302, 3 Mar. 2025. https://www.nature.com/articles/s41599-025-04550-3.\nLabrecque, Charles. “ASEAN Issues Guidelines for Artificial Intelligence.” Asia Pacific Foundation of Canada, 6 Mar. 2024. https://www.asiapacific.ca/publication/asean-issues-guidelines-artificial-intelligence.\nLewis, James Andrew. “TikTok and National Security.” Center for Strategic and International Studies, 13 Mar. 2024. https://www.csis.org/analysis/tiktok-and-national-security.\nMinistry of Foreign Affairs of the People’s Republic of China. “Uphold Unity and Cooperation in Global Digital Governance.” 25 May 2023. https://www.mfa.gov.cn/eng/wjb/zzjg_663340/jks_665232/kjlc_665236/qtwt_665250/202406/t20240606_11405184.html.\nNational Security Commission on Artificial Intelligence (NSCAI). Final Report: Chapter 11 — Accelerating AI Innovation. Mar. 2021. https://reports.nscai.gov/final-report/chapter-11.\nOrganisation for Economic Co-operation and Development (OECD). “R&D Spending Growth Slows in OECD, Surges in China; Government Support for Energy and Defence R&D Rises Sharply.” Statistical Release, 31 Mar. 2025. https://www.oecd.org/en/data/insights/statistical-releases/2025/03/rd-spending-growth-slows-in-oecd-surges-in-china-government-support-for-energy-and-defence-rd-rises-sharply.html.\nParameswaran, Prashanth. “Southeast Asia and US–China Competition: Contours, Realities, and Implications for the Indo-Pacific.” Wilson Center, 21 Dec. 2023. https://5g.wilsoncenter.org/article/southeast-asia-and-us-china-competition-contours-realities-and-implications-indo-pacific.\n\nSafe and Ethical AI (SEA) Platform Network. “Linking Artificial Intelligence Principles: Principles Directory.” Linking-AI-Principles.org, accessed 15 May 2025. https://www.linking-ai-principles.org/principles. linking-ai-principles.org\n\nScharre, Paul. “Decoupling Wastes U.S. Leverage on China: Keeping Chinese Firms Dependent on Western Chips Is a Better Strategy.” Foreign Policy, 13 Jan. 2023, https://foreignpolicy.com/2023/01/13/china-decoupling-chips-america/.\nStanford Institute for Human-Centered Artificial Intelligence (HAI). The 2024 AI Index Report. Stanford University, Apr. 2024. https://hai.stanford.edu/ai-index/2024-ai-index-report.\nU.S. Department of Commerce. “Two Years Later: Funding from the CHIPS and Science Act Is Creating Quality Jobs and Growing Local Economies.” 9 Aug. 2024. https://www.commerce.gov/news/blog/2024/08/two-years-later-funding-chips-and-science-act-creating-quality-jobs-growing-local.\nWIPO. World Intellectual Property Indicators 2024: Patent Highlights. 2024. https://www.wipo.int/web-publications/world-intellectual-property-indicators-2024-highlights/en/patents-highlights.html.\nWoolston, Chris. “What China’s Leading Position in Natural Sciences Means for Global Research.” Nature, 9 Aug. 2023. https://www.nature.com/articles/d41586-023-02159-7.\nZhao, Yimeng. “Fewer Chinese Studying in US Due to Rising Tensions.” China Daily, 14 Apr. 2025. https://global.chinadaily.com.cn/a/202504/14/WS67fc5e87a3104d9fd381f08b.html."
-  },
-  {
-    "objectID": "posts/vacuous-buddhism/index.html",
-    "href": "posts/vacuous-buddhism/index.html",
-    "title": "Vacuous Truth and Buddhism",
-    "section": "",
-    "text": "Euler diagram of a vacuously true implication. Image: The Proofs Project, Department of Mathematics, Virginia Tech (source)."
-  },
-  {
-    "objectID": "posts/vacuous-buddhism/index.html#vacuous-truth-in-computer-science",
-    "href": "posts/vacuous-buddhism/index.html#vacuous-truth-in-computer-science",
-    "title": "Vacuous Truth and Buddhism",
-    "section": "Vacuous Truth in Computer Science",
-    "text": "Vacuous Truth in Computer Science\nIn discrete mathematics, a universally quantified statement has the form:\n\\[\n\\forall x \\in S,\\ P(x)\n\\]\nThis means that for every element in set \\(S\\), some property \\(P\\) holds.\nBut what happens if \\(S\\) is empty?\nThe statement is still true! Since there are no elements in \\(S\\), there can’t be any counterexamples. This is called vacuous truth.\nFor example, “Every unicorn in my apartment is blue” is technically true if there are no unicorns in my apartment.\nThis idea appears in programming, too:\nall([])  # True\nPython’s all() returns True for an empty iterable because no element violates the condition.\nWhat’s interesting is that the truth comes entirely from the absence of objects that we are making claims about."
-  },
-  {
-    "objectID": "posts/vacuous-buddhism/index.html#buddhism-through-vacuous-truth",
-    "href": "posts/vacuous-buddhism/index.html#buddhism-through-vacuous-truth",
-    "title": "Vacuous Truth and Buddhism",
-    "section": "Buddhism Through Vacuous Truth",
-    "text": "Buddhism Through Vacuous Truth\n\n1. Non-Self (Anattā)\nSuppose you ask yourself, “What defines my worth? Is it my career, intelligence, or achievements?” Buddhism challenges the assumption underlying this question: that there is a permanent, independent self whose worth needs to be defined. The Buddhist concept of anattā, or non-self, teaches that what we call the self is not a fixed, unchanging entity.\nNow imagine a set \\(S\\) containing all permanent, independent selves. Under this Buddhist view, \\(S\\) is empty. Statements like “Every permanent self derives its worth from career success” become vacuously true.\nThe important takeaway isn’t that career success defines our worth. Just like the unicorns in my apartment, the statement is only true because \\(S\\) is empty, so it doesn’t actually tell us anything about career success.\n\n\n2. Impermanence (Anicca)\nAnother central Buddhist teaching is anicca, or impermanence: conditioned things are subject to change. Consider the statement, “Every achievement that guarantees permanent happiness is worth pursuing.” If no achievement can guarantee permanent happiness, the set of such achievements is empty, making the statement vacuously true.\nAgain, this doesn’t mean those achievements are worth pursuing. The opposite statement, “No achievement that guarantees permanent happiness is worth pursuing,” is vacuously true as well. When a statement and its opposite are both true, it’s a sign that the set we’re reasoning about is empty, not that we’ve learned something about what’s in it."
-  },
-  {
-    "objectID": "posts/vacuous-buddhism/index.html#conclusion",
-    "href": "posts/vacuous-buddhism/index.html#conclusion",
-    "title": "Vacuous Truth and Buddhism",
-    "section": "Conclusion",
-    "text": "Conclusion\nOf course, vacuous truth is a logical property, not a proof of Buddhist philosophy. But I find this analogy particularly useful as it frames challenging Buddhist concepts using vacuous truth, a concept that I am already familiar with."
-  },
-  {
-    "objectID": "other.html",
-    "href": "other.html",
-    "title": "Other",
-    "section": "",
-    "text": "Codeforces profile"
-  },
-  {
-    "objectID": "other.html#competitions",
-    "href": "other.html#competitions",
-    "title": "Other",
-    "section": "",
-    "text": "Codeforces profile"
-  },
-  {
-    "objectID": "LICENSE.html",
-    "href": "LICENSE.html",
-    "title": "License",
-    "section": "",
-    "text": "Copyright © 2026 Dylan Dodds"
-  },
-  {
-    "objectID": "LICENSE.html#writing-and-images",
-    "href": "LICENSE.html#writing-and-images",
-    "title": "License",
-    "section": "Writing and images",
-    "text": "Writing and images\nThe posts, pages and images on this site are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). You may share and adapt them for any purpose, as long as you give appropriate credit, link to the license, and indicate if changes were made."
-  },
-  {
-    "objectID": "LICENSE.html#code",
-    "href": "LICENSE.html#code",
-    "title": "License",
-    "section": "Code",
-    "text": "Code\nThe site’s source code, and code snippets in posts, are licensed under the MIT License:\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\nTHE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE."
   }
 ]
