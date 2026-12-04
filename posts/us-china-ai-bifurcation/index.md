@@ -16,7 +16,7 @@ draft: false
 ::: {.callout-note appearance="simple"}
 ## About this essay
 *December 2026:*
-I wrote this as the final research paper for the Dean's Circle Research Seminar, a year-long honors course in NYU Liberal Studies on borders and the issues around them. I chose the US–China technology race because it sits where my own background does: I'm an American who grew up in Hong Kong, and I study computer science with a focus on AI and machine learning. I also chose it because of how pressing the issue was at the time of writing, and it has only grown more since. The essay is reproduced as submitted in May 2025.
+I wrote this as the final research paper for the Dean's Circle Research Seminar, a year-long honors course in NYU Liberal Studies on borders and the issues around them. I chose the US–China technology race as it connects with my own background: I'm an American who grew up in Hong Kong, and I study computer science and hope to work in AI and machine learning. I also chose it because of how pressing the issue was at the time of writing, and it has only grown more since. The essay is reproduced as submitted in May 2025.
 :::
 
 | Dylan Dodds
