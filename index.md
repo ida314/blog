@@ -31,7 +31,7 @@ English (native), Japanese (native), Chinese (intermediate), Portuguese (basic)
 | | |
 |:--|:--|
 | Jan.–May 2026 | **Creativity & Innovation Fellowship** — NYU Shanghai. Studied creativity and innovation in modern China. Personal project on Buddhism; built Monk in Your Pocket. |
-| Sep. 2024 – May 2025 | **Dean's Circle Honors Seminar** — NYU Liberal Studies. Year-long seminar on borders, including a trip to Abu Dhabi. Paper: "US–China AI Race: Navigating the Bifurcation of Global Technology Ecosystems" |
+| Sep. 2024 – May 2025 | **Dean's Circle Honors Seminar** — NYU Liberal Studies. Year-long seminar on borders, including a funded trip to NYU Abu Dhabi. Paper: "US–China AI Race: Navigating the Bifurcation of Global Technology Ecosystems" |
 | 2023–2024 | **Dean's List** — NYU Liberal Studies |
 
 : {tbl-colwidths="[14,86]" .borderless .honors-table .honors-wide}
