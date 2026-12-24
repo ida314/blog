@@ -1,7 +1,11 @@
-/.quarto/
-docs/
-**/*.quarto_ipynb
+/public/
+/resources/
+.hugo_build.lock
 .DS_Store
 *.swp
 *~
 _drafts/
+
+# Build output left over from Quarto; safe to delete along with these two lines
+/.quarto/
+/docs/

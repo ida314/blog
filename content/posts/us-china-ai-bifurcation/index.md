@@ -1,32 +1,24 @@
 ---
 title: "US–China AI Race: Navigating the Bifurcation of Global Technology Ecosystems"
 description: "How techno-nationalism and weaponized interdependence are splitting AI into two partially separate technology ecosystems, and what that means for everyone else."
-image: patent-filings.png
-lightbox: true
-author:
-  - name: Dylan Dodds
-    url: https://dylanyuma.com
+images: [patent-filings.png]
 date: 2025-05-15
-categories: [ai, geopolitics, china]
-reference-location: margin
-title-block-style: none # the essay's own header block serves as the title
+tags: [ai, geopolitics, china]
+type: essay # not "blog", so the theme leaves its title and date off: the essay's own header serves as the title
 draft: false 
 ---
 
-::: {.callout-note appearance="simple"}
-## About this essay
-*December 2026:*
-I wrote this as the final research paper for the Dean's Circle Research Seminar, a year-long honors course in NYU Liberal Studies on borders and the issues around them. I chose the US–China technology race as it connects with my own background: I'm an American who grew up in Hong Kong, and I study computer science and hope to work in AI and machine learning. I also chose it because of how pressing the issue was at the time of writing, and it has only grown more since. The essay is reproduced as submitted in May 2025.
-:::
+> **About this essay**\
+> *December 2026:*
+> I wrote this as the final research paper for the Dean's Circle Research Seminar, a year-long honors course in NYU Liberal Studies on borders and the issues around them. I chose the US–China technology race as it connects with my own background: I'm an American who grew up in Hong Kong, and I study computer science and hope to work in AI and machine learning. I also chose it because of how pressing the issue was at the time of writing, and it has only grown more since. The essay is reproduced as submitted in May 2025.
 
-| Dylan Dodds
-| Julie Mostov
-| Dean's Circle Research Seminar
-| May 15th 2025
+Dylan Dodds\
+Julie Mostov\
+Dean's Circle Research Seminar\
+May 15th 2025
 
-::: {.text-center}
 US--China AI Race: Navigating the Bifurcation of Global Technology Ecosystems
-:::
+{.text-center}
 
 ## Introduction and Context
 
@@ -66,7 +58,7 @@ Despite these headwinds, some avenues remain open. Academic conferences and mult
 
 ## Standards and Platform Ecosystem
 
-Global technology standards and digital platforms are another arena of competition. Standards-setting bodies (for 5G, AI protocols, data formats) are increasingly contested. In 5G, for example, Chinese firms like Huawei and ZTE have led many patents and participate actively in 3rd Generation Partnership Project **(**3GPP[^2]) working groups, but US/EU counterparts are seeking to limit their influence (through vendor bans and alternative alliances). In AI, UNESCO's 2021 "Recommendation on the Ethics of AI" provides a global baseline of principles (adopted by 193 countries), but major powers still push separate frameworks. Europe's forthcoming AI Act will impose binding rules on AI use, reflecting European values of privacy and human oversight, whereas China has issued high-level AI governance plans that emphasize "people-centred" development and national security (SEA). In practice, tech standards -- from cybersecurity protocols to AI safety metrics -- are fragmenting along geopolitical lines.
+Global technology standards and digital platforms are another arena of competition. Standards-setting bodies (for 5G, AI protocols, data formats) are increasingly contested. In 5G, for example, Chinese firms like Huawei and ZTE have led many patents and participate actively in 3rd Generation Partnership Project (3GPP[^2]) working groups, but US/EU counterparts are seeking to limit their influence (through vendor bans and alternative alliances). In AI, UNESCO's 2021 "Recommendation on the Ethics of AI" provides a global baseline of principles (adopted by 193 countries), but major powers still push separate frameworks. Europe's forthcoming AI Act will impose binding rules on AI use, reflecting European values of privacy and human oversight, whereas China has issued high-level AI governance plans that emphasize "people-centred" development and national security (SEA). In practice, tech standards -- from cybersecurity protocols to AI safety metrics -- are fragmenting along geopolitical lines.
 
 Digital platforms likewise mirror this bifurcation. The world's two biggest platforms -- the Google-led and the China-led ecosystems -- now operate largely in parallel spheres. US internet companies (Google, Meta, Microsoft, Amazon) hold leading global market share in search, social media, cloud, and e-commerce. Conversely, Chinese firms (Baidu, Tencent, Alibaba, ByteDance) dominate China's internet and have significant footprints in Asia, Africa, and other emerging markets. Some platforms have become political flashpoints. For example, Huawei's AppGallery competes with Google Play; US efforts to mandate TikTok's divestiture reflect fears of Chinese data access (Lewis). Cross-border sanctions and bans (e.g., US bans on transacting with certain Chinese tech firms) effectively carve up the platform economy.
 
@@ -118,9 +110,9 @@ Yet this bifurcation is not total. Many global actors remain interconnected -- u
 
 In conclusion, the US--China AI race is reshaping the world's technology map. Decision-makers must navigate the trade-offs between competition and cooperation, sovereignty and openness. By grounding strategy in data and theory -- as I have done here -- policymakers can better manage the bifurcation, mitigate its downsides for global innovation, and ensure that the world benefits from AI development rather than not.
 
-## Appendix.
+## Appendix. {#appendix.}
 
-![](patent-filings.png){width="6.5in" height="4.222222222222222in"}
+![](patent-filings.png)
 
 Figure 1.1: Graph showing the growth of patent applications worldwide (2009 to 2023).
 

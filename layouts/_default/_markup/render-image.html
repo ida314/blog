@@ -1,0 +1,32 @@
+{{- /* Shows ![caption](file) with its caption, and shrinks images wider than twice their display size.
+       The line after an image can set its alt text and height: {alt="..." height=200}. */ -}}
+{{- $src := .Destination | safeURL -}}
+{{- $size := "" | safeHTMLAttr -}}
+{{- with .PageInner.Resources.Get .Destination -}}
+  {{- $file := . -}}
+  {{- if ne .MediaType.SubType "svg" -}}
+    {{- $width := .Width -}}
+    {{- $height := .Height -}}
+    {{- with $.Attributes.height -}}
+      {{- $height = int . -}}
+      {{- $width = div (mul $file.Width $height) $file.Height -}}
+    {{- end -}}
+    {{- $max := mul 2 (cond (gt $width 720) 720 $width) -}}
+    {{- if gt $file.Width $max -}}
+      {{- $file = $file.Resize (printf "%dx" $max) -}}
+    {{- end -}}
+    {{- $size = printf "width=\"%d\" height=\"%d\"" $width $height | safeHTMLAttr -}}
+  {{- end -}}
+  {{- $src = $file.RelPermalink -}}
+{{- end -}}
+{{- $alt := .Attributes.alt | default .PlainText -}}
+{{- if and .IsBlock .Text -}}
+<figure>
+  <img src="{{ $src }}" alt="{{ $alt }}" {{ $size }}>
+  <figcaption>{{ .Text }}</figcaption>
+</figure>
+{{- else if .IsBlock -}}
+<p><img src="{{ $src }}" alt="{{ $alt }}" {{ $size }}></p>
+{{- else -}}
+<img src="{{ $src }}" alt="{{ $alt }}" {{ $size }}>
+{{- end -}}

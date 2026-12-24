@@ -1,0 +1,48 @@
+baseURL = "https://dylanyuma.com/"
+title = "Dylan Dodds"
+theme = "hugo-bearblog"
+locale = "en-US"
+enableRobotsTXT = true
+buildFuture = true
+disableKinds = ["taxonomy", "term"]
+
+[params]
+  description = "Dylan's technical posts"
+  dateFormat = "01/02/2006" # MM/DD/YYYY. Hugo takes a format as the date January 2, 2006 written that way
+
+[menus]
+  [[menus.main]]
+    name = "home"
+    pageRef = "/"
+    weight = 1
+  [[menus.main]]
+    name = "projects"
+    pageRef = "/projects"
+    weight = 2
+  [[menus.main]]
+    name = "posts"
+    pageRef = "/posts"
+    weight = 3
+
+# One feed, at /posts.xml, because that is the address subscribers already have
+[outputs]
+  home = ["html", "rss"]
+  section = ["html"]
+
+[outputFormats.rss]
+  baseName = "posts"
+
+[markup.highlight]
+  noClasses = false # the colours are in layouts/partials/custom_head.html, so they can follow dark mode
+
+[markup.goldmark.parser]
+  wrapStandAloneImageWithinParagraph = false # an image on its own line becomes a figure with a caption
+  [markup.goldmark.parser.attribute]
+    block = true # allows {.class} or {height=200} on the line after a block
+
+# $...$ and $$...$$ are math, so write a literal dollar sign as \$
+[markup.goldmark.extensions.passthrough]
+  enable = true
+  [markup.goldmark.extensions.passthrough.delimiters]
+    block = [["$$", "$$"]]
+    inline = [["$", "$"]]

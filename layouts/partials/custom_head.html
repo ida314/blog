@@ -1,0 +1,106 @@
+{{- /* The theme's own referrer tag is looser than the policy in static/_headers. The last tag wins. */ -}}
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+{{- /* The theme links the feed from the home page only. */ -}}
+{{- if not .IsHome }}{{ with .Site.Home.OutputFormats.Get "rss" }}
+<link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}" title="{{ $.Site.Title }}" />
+{{- end }}{{ end }}
+<style>
+  :root {
+    color-scheme: light dark; /* so scrollbars go dark too */
+    --code-background: #f0f0f0;
+    --code-comment: #5c6b70;
+    --code-keyword: #00652b;
+    --code-string: #9a3412;
+    --code-name: #1d4f9c;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --code-background: #0a3542;
+      --code-comment: #9fb3b9;
+      --code-keyword: #86d9a6;
+      --code-string: #f0b48a;
+      --code-name: #9cc8ff;
+    }
+
+    /* Keeps black lines visible in diagrams with a transparent background */
+    img {
+      background: #fff;
+    }
+  }
+
+  /* The theme leaves plain code blocks unstyled, so long lines widened the page on phones */
+  pre {
+    box-sizing: border-box;
+    padding: 10px 12px;
+    border-radius: 3px;
+    background: var(--code-background);
+    overflow-x: auto;
+  }
+
+  .highlight pre {
+    margin: 0;
+  }
+
+  /* The theme's padding for inline code would shift the first line of a block */
+  pre code {
+    padding: 0;
+  }
+
+  .chroma :is(.c, .c1, .ch, .cm, .cp, .cs) {
+    color: var(--code-comment);
+  }
+
+  .chroma :is(.k, .kc, .kd, .kn, .kr, .kt, .nt, .ow) {
+    color: var(--code-keyword);
+  }
+
+  .chroma :is(.s, .s1, .s2, .sa, .sb, .sd, .se, .si, .m, .mf, .mh, .mi) {
+    color: var(--code-string);
+  }
+
+  .chroma :is(.na, .nb, .nc, .nf, .nx) {
+    color: var(--code-name);
+  }
+
+  img {
+    height: auto;
+  }
+
+  figure {
+    margin: 1em 0;
+    text-align: center;
+  }
+
+  figcaption {
+    font-size: 0.875em;
+  }
+
+  /* On phones, the date goes above the title instead of beside it */
+  @media (max-width: 480px) {
+    ul.blog-posts li {
+      display: block;
+    }
+  }
+
+  .text-center {
+    text-align: center;
+  }
+
+  .honors-table {
+    font-size: 0.875em;
+    border-spacing: 0;
+  }
+
+  .honors-table thead {
+    display: none;
+  }
+
+  .honors-table td {
+    padding: 0.2em 0.6em 0.2em 0;
+    vertical-align: top;
+  }
+</style>
+{{- if .HasShortcode "codeforces" }}
+{{ partial "codeforces_style.html" . }}
+{{- end }}

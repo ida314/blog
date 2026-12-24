@@ -1,0 +1,3 @@
+{{- $handle := .Get 0 -}}
+<div id="cf-graph" class="cf-graph" data-handle="{{ $handle }}"><a class="cf-fallback" href="https://codeforces.com/profile/{{ $handle }}" target="_blank" rel="noopener">Codeforces profile</a></div>
+<script src="{{ "cf-graph.js" | relURL }}"></script>

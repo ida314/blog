@@ -1,22 +1,17 @@
 ---
-title: "How I tried to trick my homelab services"
-image: odysseus.jpg
-lightbox: true
+title: "How I tricked my homelab services"
+images: [odysseus.jpg]
 description: "How I built a model-aware LLM scheduler so one GPU can serve every service in my homelab."
-author:
-  - name: Dylan Dodds
-    url: https://dylanyuma.com
 date: 2026-08-16
-categories: [homelab, llm, systems, scheduling]
+tags: [homelab, llm, systems, scheduling]
 draft: false # setting this to `true` will prevent your post from appearing on your listing page until you're ready!
-pinned: true
 ---
 
 ![Arnold Böcklin, *Odysseus and Polyphemus*, 1896.](odysseus.jpg)
 
 Code: [ida314/stupid-inference-router](https://github.com/ida314/stupid-inference-router)
 
-# Technical Writeup: SIR (stupid-inference-router). How I made a scheduler for LLM calls on my homelab.
+# Technical Writeup: SIR (stupid-inference-router). How I made a scheduler for LLM calls on my homelab. {#technical-writeup-sir-stupid-inference-router.-how-i-made-a-scheduler-for-llm-calls-on-my-homelab.}
 
 ## The problem
 

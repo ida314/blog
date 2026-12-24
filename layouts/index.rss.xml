@@ -1,0 +1,30 @@
+{{- /* The feed: posts only, in full. Hugo's default carries only summaries, and lists every page.
+       Each guid is the post's address, so changing an address makes readers show the post again. */ -}}
+{{- printf "<?xml version=\"1.0\" encoding=\"utf-8\"?>" | safeHTML }}
+{{- $posts := (where .Site.RegularPages "Section" "posts").ByDate.Reverse }}
+{{- $date := "Mon, 02 Jan 2006 15:04:05 GMT" }}
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>{{ .Site.Title }}</title>
+    <link>{{ "posts/" | absURL }}</link>
+    <description>{{ .Site.Params.description }}</description>
+    <language>{{ .Site.Language.Locale }}</language>
+    <atom:link href="{{ (.OutputFormats.Get "rss").Permalink }}" rel="self" type="application/rss+xml" />
+    {{- range first 1 $posts }}
+    <lastBuildDate>{{ .Date.UTC.Format $date }}</lastBuildDate>
+    {{- end }}
+    {{- range $posts }}
+    <item>
+      <title>{{ .Title }}</title>
+      <dc:creator>{{ $.Site.Title }}</dc:creator>
+      <link>{{ .Permalink }}</link>
+      <guid>{{ .Permalink }}</guid>
+      <pubDate>{{ .Date.UTC.Format $date }}</pubDate>
+      {{- range .Params.tags }}
+      <category>{{ . }}</category>
+      {{- end }}
+      <description>{{ replace .Content "src=\"/" (printf "src=\"%s" ("" | absURL)) | transform.XMLEscape | safeHTML }}</description>
+    </item>
+    {{- end }}
+  </channel>
+</rss>

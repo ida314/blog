@@ -1,17 +1,14 @@
 ---
-title: "Vacuous Truth and Buddhism"
-image: vacuous-euler.png
-lightbox: true
+title: "Vacuous truth and buddhism"
+images: [vacuous-euler.png]
 description: "How we can use vacuous truth to examine hard Buddhist concepts."
-author:
-  - name: Dylan Dodds
-    url: https://dylanyuma.com
 date: 2026-10-19
-categories: [discrete, buddhism]
+tags: [discrete, buddhism]
 draft: false # setting this to `true` will prevent your post from appearing on your listing page until you're ready!
 ---
 
-![Euler diagram of a vacuously true implication. Image: [The Proofs Project](https://math.vt.edu/proofs-project.html), Department of Mathematics, Virginia Tech ([source](https://math.vt.edu/content/dam/math_vt_edu/proofs-project/website-images/tasks/Reu_vacuous.png)).](vacuous-euler.png){fig-alt="Euler diagram: a set P inside a set Q inside a universe U, with P shaded and labelled 'Empty in vacuous case'."}
+![Euler diagram of a vacuously true implication. Image: [The Proofs Project](https://math.vt.edu/proofs-project.html), Department of Mathematics, Virginia Tech ([source](https://math.vt.edu/content/dam/math_vt_edu/proofs-project/website-images/tasks/Reu_vacuous.png)).](vacuous-euler.png)
+{alt="Euler diagram: a set P inside a set Q inside a universe U, with P shaded and labelled 'Empty in vacuous case'."}
 
 # When the Set Is Empty: Vacuous Truth and Buddhism
 
@@ -47,7 +44,7 @@ What's interesting is that the truth comes entirely from the absence of objects 
 
 ## Buddhism Through Vacuous Truth
 
-### 1. Non-Self (*Anattā*)
+### 1. Non-Self (*Anattā*) {#non-self-anattā}
 
 Suppose you ask yourself, "What defines my worth? Is it my career, intelligence, or achievements?" Buddhism challenges the assumption underlying this question: that there is a permanent, independent self whose worth needs to be defined. The Buddhist concept of *anattā*, or non-self, teaches that what we call the self is not a fixed, unchanging entity.
 
@@ -55,7 +52,7 @@ Now imagine a set $S$ containing all permanent, independent selves. Under this B
 
 The important takeaway isn't that career success defines our worth. Just like the unicorns in my apartment, the statement is only true because $S$ is empty, so it doesn't actually tell us anything about career success.
 
-### 2. Impermanence (*Anicca*)
+### 2. Impermanence (*Anicca*) {#impermanence-anicca}
 
 Another central Buddhist teaching is *anicca*, or impermanence: conditioned things are subject to change. Consider the statement, "Every achievement that guarantees permanent happiness is worth pursuing." If no achievement can guarantee permanent happiness, the set of such achievements is empty, making the statement vacuously true.
 

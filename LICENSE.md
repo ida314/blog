@@ -1,7 +1,3 @@
----
-title: License
----
-
 Copyright © 2026 Dylan Dodds
 
 ## Writing and images
