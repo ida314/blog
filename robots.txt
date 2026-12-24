@@ -1,1 +1,2 @@
+User-Agent: *
 Sitemap: https://dylanyuma.com/sitemap.xml
