@@ -104,3 +104,15 @@
 {{- if .HasShortcode "codeforces" }}
 {{ partial "codeforces_style.html" . }}
 {{- end }}
+{{- /* For essays: `indent: true` indents the first line of each paragraph, from the first heading up to the appendix. */ -}}
+{{- if .Params.indent }}
+<style>
+  content > h2 ~ p {
+    text-indent: 2em;
+  }
+
+  content > h2[id^="appendix"] ~ p {
+    text-indent: 0;
+  }
+</style>
+{{- end }}

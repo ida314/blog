@@ -5,6 +5,7 @@ images: [patent-filings.png]
 date: 2025-05-15
 tags: [ai, geopolitics, china]
 type: essay # not "blog", so the theme leaves its title and date off: the essay's own header serves as the title
+indent: true # first-line paragraph indents
 draft: false 
 ---
 
