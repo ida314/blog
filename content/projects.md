@@ -4,17 +4,16 @@ title: "Projects"
 
 ## Projects
 
-- [mark](https://github.com/ida314/mark): A persistent personal agent with a crash-safe journal, running on local hardware
-- [stupid-inference-router](https://github.com/ida314/stupid-inference-router): A model-aware scheduler that shares one GPU between several LLMs
-- [job-tracker](https://github.com/ida314/job-tracker): A deterministic pipeline that checks ~89 company job boards every night
-- [Monk in Your Pocket](https://github.com/ida314/miyp): A chatbot that answers personal struggles with guidance from early Buddhist scriptures, citing each passage
-- [p80 (Language Learning)](https://github.com/ida314/p80): Turns videos a learner already watches into offline vocabulary and grammar drills
-- [p99 (DSA Study Tool)](https://github.com/ida314/p99): A local-first TUI that turns interview prep into timed, scored runs with spaced repetition
-- [uselimit](https://github.com/ida314/uselimit): A zero-dependency TypeScript library for usage quotas in AI/API products
+<!-- Rule: each entry, here and under Open Source, must fit on one line at desktop width (about 70 characters, name included). -->
+
+- [mark](https://github.com/ida314/mark): A persistent personal agent on local hardware
+- [stupid-inference-router](https://github.com/ida314/stupid-inference-router): Shares one GPU between several LLMs
+- [job-tracker](https://github.com/ida314/job-tracker): Checks ~89 company job boards every night
+- [Monk in Your Pocket](https://github.com/ida314/miyp): Guidance from early Buddhist scriptures
+- [p80 (Language Learning)](https://github.com/ida314/p80): Turns videos into offline drills
+- [p99 (DSA Study Tool)](https://github.com/ida314/p99): A TUI for timed, scored interview prep
+- [uselimit](https://github.com/ida314/uselimit): A TypeScript library for API usage quotas
 
 ## Open Source
 
-  - [OpenTelemetry Collector 
-  #15371](https://github.com/open-telemetry/opentelemetry-collector/pull/15371)
-  (merged): Added stability levels for resource attributes to `mdatagen`, the
-  Collector's code generator, including schema, validation and generated docs
+- [OpenTelemetry #15371](https://github.com/open-telemetry/opentelemetry-collector/pull/15371) (merged): Resource attribute stability levels
