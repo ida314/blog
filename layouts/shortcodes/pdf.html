@@ -1,0 +1,3 @@
+{{- /* Shows a PDF from static/ inside the page, with a link that opens it in a new tab. Usage: {{< pdf src="/resume.pdf" title="CV" >}} */ -}}
+<iframe src="{{ .Get "src" }}#view=FitH" title="{{ .Get "title" }}" style="display: block; margin: 1em 0; box-sizing: border-box; width: 100%; aspect-ratio: 8.5 / 11.6; border: 1px solid #8886"></iframe>
+<p><a href="{{ .Get "src" }}" target="_blank" rel="noopener">open</a></p>

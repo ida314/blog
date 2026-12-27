@@ -9,6 +9,7 @@ Source for my personal site and posts at [dylanyuma.com](https://dylanyuma.com),
 | `content/_index.md` | Home page and bio |
 | `content/posts/_index.md` | Posts listing |
 | `content/projects.md` | Projects and open source contributions |
+| `content/cv.md` | The cv tab, at `/cv/`. Shows `static/resume.pdf` inside the page |
 | `content/other.md` | The Codeforces rating graph, at `/other/`. Not in the menu |
 | `content/posts/<slug>/index.md` | One folder per published post, with its images alongside |
 | `_drafts/` | Unpublished posts. Gitignored, so it stays on this machine, and outside `content/`, so it never renders |
@@ -68,7 +69,7 @@ The workflow pins the Hugo version. When Fedora's Hugo moves ahead of it, update
 
 ## Resume
 
-The resume is deliberately not on the site. The deploy fails if any published PDF looks like it contains a phone number.
+The cv tab shows `static/resume.pdf`, a public version without a phone number or email. The deploy fails if any published PDF looks like it contains a phone number.
 
 ## License
 

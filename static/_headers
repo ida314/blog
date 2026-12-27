@@ -5,3 +5,7 @@
   Permissions-Policy: camera=(), microphone=(), geolocation=()
   X-Frame-Options: SAMEORIGIN
   Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com https://cdn.jsdelivr.net data:; img-src 'self' data: https://userpic.codeforces.org; connect-src 'self' https://cloudflareinsights.com https://codeforces.com; frame-ancestors 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://buttondown.com
+
+# Chrome may refuse to show a PDF served with object-src 'none'
+/resume.pdf
+  ! Content-Security-Policy

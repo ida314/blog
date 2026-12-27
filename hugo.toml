@@ -23,6 +23,10 @@ disableKinds = ["taxonomy", "term"]
     name = "posts"
     pageRef = "/posts"
     weight = 3
+  [[menus.main]]
+    name = "cv"
+    pageRef = "/cv"
+    weight = 4
 
 # One feed, at /posts.xml, because that is the address subscribers already have
 [outputs]
