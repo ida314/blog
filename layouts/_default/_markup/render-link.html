@@ -1,0 +1,4 @@
+{{- /* Links to other sites open in a new tab. Links within this site stay in the same one. */ -}}
+{{- $external := strings.HasPrefix .Destination "http" -}}
+<a href="{{ .Destination | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ if $external }} target="_blank" rel="noopener"{{ end }}>{{ .Text }}</a>
+{{- /* This comment trims the line break after the link. */ -}}
