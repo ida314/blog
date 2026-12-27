@@ -3,8 +3,8 @@
 
 ## Contact
 
-NYC, Hong Kong\
-Email: dylan[at]dodds[dot]org\
+NYC\
+Email: first name [at] last name [dot] org\
 [GitHub](https://github.com/ida314)\
 [LinkedIn](https://linkedin.com/in/dylandodds)\
 [X](https://x.com/dyd852)
@@ -13,7 +13,7 @@ Email: dylan[at]dodds[dot]org\
 
 I'm a senior studying CS at NYU, graduating in May 2027. My past engineering work has been backend for AI/ML systems and full-stack applications for manufacturing, and right now I'm most interested in agents, LLM evals and observability, and inference infrastructure.
 
-I grew up speaking English and Japanese, and I've recently spent much of my time in China, with a semester at NYU Shanghai and an internship in Shenzhen. I'm drawn to work that connects the U.S. and Asia, whether through technology, research or people.
+I grew up in Hong Kong speaking English and Japanese, and I've recently spent much of my time in China, with a semester at NYU Shanghai and an internship in Shenzhen. I'm drawn to work that connects the U.S. and Asia, whether through technology, research or people.
 
 In my free time you will often find me doing Jiu-Jitsu, cooking, reading a book, or learning a new language.
 
