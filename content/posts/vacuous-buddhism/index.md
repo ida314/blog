@@ -4,7 +4,7 @@ images: [vacuous-euler.png]
 description: "How we can use vacuous truth to examine hard Buddhist concepts."
 date: 2026-10-19
 tags: [discrete, buddhism]
-draft: false # setting this to `true` will prevent your post from appearing on your listing page until you're ready!
+draft: true # setting this to `true` will prevent your post from appearing on your listing page until you're ready!
 ---
 
 ![Euler diagram of a vacuously true implication. Image: [The Proofs Project](https://math.vt.edu/proofs-project.html), Department of Mathematics, Virginia Tech ([source](https://math.vt.edu/content/dam/math_vt_edu/proofs-project/website-images/tasks/Reu_vacuous.png)).](vacuous-euler.png)

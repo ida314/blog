@@ -4,7 +4,7 @@ images: [odysseus.jpg]
 description: "How I built a model-aware LLM scheduler so one GPU can serve every service in my homelab."
 date: 2026-08-16
 tags: [homelab, llm, systems, scheduling]
-draft: false # setting this to `true` will prevent your post from appearing on your listing page until you're ready!
+draft: true # setting this to `true` will prevent your post from appearing on your listing page until you're ready!
 ---
 
 ![Arnold Böcklin, *Odysseus and Polyphemus*, 1896.](odysseus.jpg)
