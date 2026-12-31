@@ -1,7 +1,5 @@
 ![](images/yourphoto.jpg)
-{height=200 alt="Photo of Dylan Dodds"}
-
-## Contact
+{height=200 alt="Photo of Dylan Dodds"} 
 
 NYC\
 Email: first name [at] last name [dot] org\
@@ -9,11 +7,15 @@ Email: first name [at] last name [dot] org\
 [LinkedIn](https://linkedin.com/in/dylandodds)\
 [X](https://x.com/dyd852)
 
+I make delightful software.
+
 ## About
 
-I'm a senior studying CS at NYU, graduating in May 2027. My past engineering work has been backend for AI/ML systems and full-stack applications for manufacturing, and right now I'm most interested in agents, LLM evals and observability, and inference infrastructure.
+Senior studying CS at NYU graduating in May 2027. 
 
-I grew up in Hong Kong speaking English and Japanese, and I've recently spent much of my time in China, with a semester at NYU Shanghai and an internship in Shenzhen. I'm drawn to work that connects the U.S. and Asia, whether through technology, research or people.
+I have worked on backend systems, applied AI, and on full-stack desktop applications. Now interested in LLM agents, inference infrastructure, software observability and security.
+
+I grew up in Hong Kong speaking English and Japanese, and I've recently spent much of my time in China, with a semester at NYU Shanghai and previously an internship in Shenzhen. I'm drawn to work that connects the U.S. and Asia, whether through technology, research or people.
 
 In my free time you will often find me doing Jiu-Jitsu, cooking, reading a book, or learning a new language.
 
