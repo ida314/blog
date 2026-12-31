@@ -83,6 +83,27 @@
     }
   }
 
+  /* Projects: two dates, then the name and description on one line, or stacked where that can't fit */
+  ul.projects li > span {
+    flex-basis: 225px;
+  }
+
+  ul.projects li {
+    white-space: nowrap;
+  }
+
+  @media (max-width: 760px) {
+    ul.projects li {
+      display: block;
+      margin-bottom: 0.75em;
+      white-space: normal;
+    }
+
+    ul.projects .description {
+      display: block;
+    }
+  }
+
   .text-center {
     text-align: center;
   }

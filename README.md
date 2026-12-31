@@ -8,7 +8,7 @@ Source for my personal site and posts at [dylanyuma.com](https://dylanyuma.com),
 |---|---|
 | `content/_index.md` | Home page and bio |
 | `content/posts/_index.md` | Posts listing |
-| `content/projects.md` | Projects and open source contributions |
+| `content/projects/<slug>.md` | One file per project or open source contribution. See [Adding a project](#adding-a-project) |
 | `content/cv.md` | The cv tab, at `/cv/`. Shows `static/resume.pdf` inside the page |
 | `content/other.md` | The Codeforces rating graph, at `/other/`. Not in the menu |
 | `content/posts/<slug>/index.md` | One folder per published post, with its images alongside |
@@ -18,6 +18,23 @@ Source for my personal site and posts at [dylanyuma.com](https://dylanyuma.com),
 | `layouts/` | What this site changes or adds: the Posts list, footer, styles, image captions, math, the feed and the Codeforces graph |
 | `static/` | Files published as they are, including the response headers (`_headers`), redirects (`_redirects`) and files excluded from the Cloudflare Worker's assets (`.assetsignore`) |
 | `archetypes/posts.md` | Starting front matter for a new post |
+
+## Adding a project
+
+Add a file to `content/projects/`:
+
+```yaml
+---
+title: "my-project"
+description: "What it does" # 60 characters at most, counting the title, or the build stops
+date: 2026-10-19 # the first commit
+link: https://github.com/ida314/my-project
+---
+```
+
+The end date is the repo's latest commit, fetched from GitHub while the site builds. The site is rebuilt once a day to keep it current. Hugo caches GitHub's replies on this machine, so run `hugo --ignoreCache` to see new ones. Set `end` to give the date yourself, and `group: open-source` to list the entry under Open Source.
+
+For a project with a page of its own instead of a link, leave out `link`, set `end` and `build: {render: always}`, and write the page below the front matter.
 
 ## Writing a post
 

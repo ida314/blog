@@ -1,0 +1,46 @@
+{{- /* The Posts list, plus an end date and a description. Entries with `group: open-source` get their own list. */ -}}
+{{ define "main" }}
+<content>
+  <h2>Projects</h2>
+  {{ template "project-list" (where .Pages "Params.group" "ne" "open-source") }}
+  <h2>Open Source</h2>
+  {{ template "project-list" (where .Pages "Params.group" "open-source") }}
+  {{ .Content }}
+</content>
+{{ end }}
+
+{{ define "project-list" }}
+  <ul class="blog-posts projects">
+    {{ range . }}
+    {{- /* Each entry must fit on one line at desktop width, so stop the build if it is too long. */ -}}
+    {{ $length := add (strings.RuneCount .Title) (strings.RuneCount .Description) }}
+    {{ if gt $length 60 }}
+      {{ errorf "%s: the title and description total %d characters, and the limit is 60" .File.Path $length }}
+    {{ end }}
+    {{ $url := .Params.link | default .Permalink }}
+    {{ if not $url }}
+      {{ errorf "%s: add a `link`, or set `build: {render: always}` to give it a page of its own" .File.Path }}
+    {{ end }}
+    {{ $end := "" }}
+    {{ if .Params.end }}
+      {{ $end = time .Params.end }}
+    {{ else if .Params.link }}
+      {{ $end = partial "latest_commit.html" .Params.link }}
+    {{ else }}
+      {{ errorf "%s: add an `end` date, because there is no repo to get it from" .File.Path }}
+    {{ end }}
+    <li>
+      <span>
+        <i>
+          <time datetime='{{ .Date.Format "2006-01-02" }}'>{{ .Date.Format site.Params.dateFormat }}</time>
+          {{- with $end }} – <time datetime='{{ .Format "2006-01-02" }}'>{{ .Format site.Params.dateFormat }}</time>{{ end }}
+        </i>
+      </span>
+      <div>
+        <a href="{{ $url }}"{{ if .Params.link }} target="_blank" rel="noopener"{{ end }}>{{ .Title }}</a>
+        <span class="description">{{ .Description }}</span>
+      </div>
+    </li>
+    {{ end }}
+  </ul>
+{{ end }}

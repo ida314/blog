@@ -3,6 +3,8 @@ on:
   push:
     branches:
       - main  # changes pushed to this branch will trigger a build.
+  schedule:
+    - cron: "17 9 * * *" # once a day, in UTC, to update the end dates on the projects page
 
 jobs:
   build-deploy:
@@ -23,6 +25,8 @@ jobs:
         # A warning can mean that Hugo dropped part of a post, so fail the deploy instead.
         - name: Build
           run: hugo --minify --panicOnWarning
+          env:
+            HUGO_GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }} # for layouts/partials/latest_commit.html
 
         # Fail the deploy rather than publish a phone number, editor swap file or .git directory.
         - name: Check for leaks

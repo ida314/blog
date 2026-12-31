@@ -1,0 +1,18 @@
+{{- /* Takes a GitHub repo's address and returns the date of the latest commit on its default branch.
+       GitHub allows 60 requests an hour without a token. The deploy sets HUGO_GITHUB_TOKEN to raise that. */ -}}
+{{- $date := "" -}}
+{{- $url := printf "https://api.github.com/repos/%s/commits?per_page=1" (strings.TrimPrefix "https://github.com/" .) -}}
+{{- $headers := dict "Accept" "application/vnd.github+json" -}}
+{{- with os.Getenv "HUGO_GITHUB_TOKEN" -}}
+  {{- $headers = merge $headers (dict "Authorization" (printf "Bearer %s" .)) -}}
+{{- end -}}
+{{- with try (resources.GetRemote $url (dict "headers" $headers)) -}}
+  {{- with .Err -}}
+    {{- errorf "Could not get the latest commit from %s: %s" $url . -}}
+  {{- else with .Value -}}
+    {{- $date = time (index (. | transform.Unmarshal) 0).commit.author.date -}}
+  {{- else -}}
+    {{- errorf "GitHub has no repo at %s" $url -}}
+  {{- end -}}
+{{- end -}}
+{{- return $date -}}
